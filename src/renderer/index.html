@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:;">
+    <title>CaptureDesk</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>CaptureDesk</h1>
+        <p>Screen & Webcam Recorder</p>
+    </div>
+
+    <div class="section" id="source-section">
+        <div class="section-title">Select a screen or window to record</div>
+        <button id="refresh-btn">Refresh Sources</button>
+        <div id="sources-grid" class="sources-grid"></div>
+        
+        <div id="preview-container" style="display:none; position: relative; width: 100%; margin-top: 15px; border-radius: 8px; overflow: hidden; border: 1px solid #333;">
+            <video id="screen-preview" autoplay muted style="width:100%; display: block;"></video>
+            <div id="recording-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 10;">
+                <div id="overlay-timer" class="timer" style="font-size: 3em; margin: 0 0 20px 0; color: #ff4d4d; animation: blink 1s infinite;">00:00</div>
+                <button id="overlay-stop-btn" style="background: #ef4444; font-size: 1.2em; padding: 12px 24px;">⏹ Stop Recording</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Webcam</div>
+        <label class="toggle-label">
+            <input type="checkbox" id="webcam-toggle" />
+            <span>Enable webcam recording</span>
+        </label>
+        <video id="webcam-preview" autoplay muted></video>
+    </div>
+
+    <div class="section controls">
+        <button id="start-btn" disabled>Start Recording</button>
+        <button id="stop-btn" disabled>Stop Recording</button>
+        <div id="timer" class="timer">00:00</div>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div id="complete-section" class="section complete-section" style="display:none;">
+        <div class="section-title">Recording Complete</div>
+        <p id="saved-path"></p>
+        <button id="open-folder-btn">Open Folder</button>
+            <input type="text" id="rename-input" placeholder="Rename session folder..." />
+            <button id="rename-btn">Rename</button>
+            <button id="merge-btn" style="margin-left: 10px;">Export as MP4</button>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+
+</html>
