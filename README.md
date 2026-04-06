@@ -1,10 +1,6 @@
 # CaptureDesk 🎥
 *Capital Compute Take-Home Assignment*
 
-### 📹 System Walkthrough
-> Watch the app in action: Full demo of screen selection, independent streams, the new floating overlay timer, UUID saving, and the FFmpeg export!
->
-> **[screen.webm](https://github.com/user-attachments/assets/a8e82224-2916-49e7-99b0-d489245cd22a)**
 
 Hey! Welcome to **CaptureDesk**. 
 
