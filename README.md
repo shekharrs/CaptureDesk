@@ -4,8 +4,7 @@
 ### 📹 System Walkthrough
 > Watch the app in action: Full demo of screen selection, independent streams, the new floating overlay timer, UUID saving, and the FFmpeg export!
 >
-> **[Insert/Link Walkthrough Video Here]**
-> *(Note for reviewer: Replace the bracket above with the direct video/GIF link)*
+> **[screen.webm](https://github.com/user-attachments/assets/a8e82224-2916-49e7-99b0-d489245cd22a)**
 
 Hey! Welcome to **CaptureDesk**. 
 
@@ -30,7 +29,9 @@ This application was built strictly following the foundational logic and design 
 1. **The Architecture Flowchart:** Guided the implementation across 6 distinct phases—from basic Electron setup (Phase 1) to `desktopCapturer` IPC bridging (Phase 3), independent Blob manipulation (Phase 5), and finally the post-recording complete UX (Phase 6).
 2. **The UI Wireframe block:** Formed the basis of my vanilla HTML/CSS layout (Sources Grid -> Webcam Toggle -> Controls -> Post-Recording Complete block), ensuring the final product matches the structural requirements seamlessly without a bloated CSS library.
 
-*(Assuming you have access to the attached `flowchart.png` and `wireframe.png` diagrams, you can see how exactly the codebase maps 1:1 to the initial prompt structure!)*
+*<img width="1035" height="757" alt="Screenshot 2026-04-06 122238" src="https://github.com/user-attachments/assets/edd73080-1e51-4b7a-b3cc-592c262e3a67" />*
+
+*<img width="767" height="777" alt="Screenshot 2026-04-06 122416" src="https://github.com/user-attachments/assets/c1beea12-6c37-48d3-a85e-bb0a943e0c08" />*
 
 ## 🛠 Tech Stack
 - **Framework:** Electron
